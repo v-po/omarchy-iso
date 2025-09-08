@@ -28,9 +28,9 @@ echo "$OMARCHY_INSTALLER_REF" >airootfs/root/omarchy_installer_ref.txt
 echo "$OMARCHY_INSTALLER_URL" >airootfs/root/omarchy_installer_url.txt
 
 # Avoid using reflector for mirror identification as we are relying on the global CDN
-rm "airootfs/etc/systemd/system/multi-user.target.wants/reflector.service"
-rm -rf "airootfs/etc/systemd/system/reflector.service.d"
-rm -rf "airootfs/etc/xdg/reflector"
+# rm "airootfs/etc/systemd/system/multi-user.target.wants/reflector.service"
+# rm -rf "airootfs/etc/systemd/system/reflector.service.d"
+# rm -rf "airootfs/etc/xdg/reflector"
 
 # Ensure the Omarchy installer launches automatically on boot
 cp /builder/cmds/autostart.sh airootfs/root/.automated_script.sh
